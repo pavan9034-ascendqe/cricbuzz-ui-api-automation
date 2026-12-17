@@ -1,0 +1,28 @@
+{
+  "_note": "Menu labels exactly as shown on the site, each pointing to a page key in site.json. menuItems = desktop header (1280px). mobileMenuItems = hamburger drawer. mobileBottomBar = fixed bottom bar on phones. 'More', 'Go Premium', 'Log In' and 'My Account' are left out on purpose (no sign-in / subscribe).",
+  "menuItems": [
+    { "label": "Live Scores", "page": "liveScores",            "smoke": true },
+    { "label": "Schedule",    "page": "scheduleInternational", "smoke": true },
+    { "label": "Archives",    "page": "archives",              "smoke": false },
+    { "label": "News",        "page": "news",                  "smoke": false },
+    { "label": "Series",      "page": "series",                "smoke": false },
+    { "label": "Teams",       "page": "teams",                 "smoke": false },
+    { "label": "Videos",      "page": "videos",                "smoke": false },
+    { "label": "Rankings",    "page": "rankingsMen",           "smoke": true }
+  ],
+  "mobileMenuItems": [
+    { "label": "Browse Series",        "page": "series",                "smoke": false },
+    { "label": "Browse Team",          "page": "teams",                 "smoke": false },
+    { "label": "Schedule",             "page": "scheduleInternational", "smoke": true },
+    { "label": "Archives",             "page": "archives",              "smoke": false },
+    { "label": "ICC Rankings - Men",   "page": "rankingsMen",           "smoke": true },
+    { "label": "ICC Rankings - Women", "page": "rankingsWomen",         "smoke": false }
+  ],
+  "mobileBottomBar": [
+    { "label": "Home",    "page": "home",       "smoke": false },
+    { "label": "Matches", "page": "liveScores", "smoke": true },
+    { "label": "Series",  "page": "series",     "smoke": false },
+    { "label": "Videos",  "page": "videos",     "smoke": false },
+    { "label": "News",    "page": "news",       "smoke": false }
+  ]
+}

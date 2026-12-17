@@ -1,0 +1,8 @@
+{
+  "_note": "Inputs for manual test cases, by TC id. Pages are site.json keys (labels come from navigation.json), categories are rankings.json slugs, formats are rankings.json formats. No live values (names, ratings, scores).",
+  "TC-101": { "menuPage": "rankingsMen", "category": "batting", "format": "ODI" },
+  "TC-102": { "menuPages": ["liveScores", "scheduleInternational"] },
+  "TC-103": { "menuPage": "liveScores" },
+  "TC-104": { "menuPage": "scheduleInternational", "tab": "International" },
+  "TC-105": { "gender": "men", "category": "batting", "format": "ODI", "position": 1 }
+}

@@ -1,0 +1,13 @@
+{
+  "_note": "Schedule tabs (links inside main), each pointing to a page key in site.json. The upcoming-series tabs show the 'cricket schedule' heading. Never store series names or dates.",
+  "headingPattern": "cricket schedule",
+  "seriesLinkPrefix": "/cricket-series/",
+  "tabs": [
+    { "label": "Current & Future Series", "page": "series" },
+    { "label": "International",           "page": "scheduleInternational" },
+    { "label": "T20 Leagues",             "page": "scheduleLeague" },
+    { "label": "Domestic",                "page": "scheduleDomestic" },
+    { "label": "Women",                   "page": "scheduleWomen" },
+    { "label": "All Matches",             "page": "scheduleAll" }
+  ]
+}

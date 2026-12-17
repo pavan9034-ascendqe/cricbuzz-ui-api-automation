@@ -1,0 +1,17 @@
+{
+  "_note": "ICC rankings structure. Path = /cricket-stats/icc-rankings/{gender}/{category}. Formats are text tabs (plain divs, no role) that switch rows in place without changing the URL. No <table>: player rows link to /profiles/, team rows to /cricket-team/. Never store names, ratings or positions.",
+  "pathTemplate": "/cricket-stats/icc-rankings/{gender}/{category}",
+  "headingPattern": "ICC (men|women)'s Cricket Rankings",
+  "genders": [
+    { "label": "Men",   "slug": "men" },
+    { "label": "Women", "slug": "women" }
+  ],
+  "categories": [
+    { "label": "Batting",     "slug": "batting",     "rowLinkPrefix": "/profiles/" },
+    { "label": "Bowling",     "slug": "bowling",     "rowLinkPrefix": "/profiles/" },
+    { "label": "All rounder", "slug": "all-rounder", "rowLinkPrefix": "/profiles/" },
+    { "label": "Teams",       "slug": "teams",       "rowLinkPrefix": "/cricket-team/" }
+  ],
+  "formats": ["TEST", "ODI", "T20"],
+  "defaultFormat": "TEST"
+}

@@ -1,0 +1,29 @@
+{
+  "_note": "Page paths and URL patterns (regex strings). verified=true means confirmed on the live site with playwright-cli on 2026-11-06. Base URL comes from .env. Titles carry seasonal text (e.g. 'IPL 2026'), so only the brand pattern is stored.",
+  "titlePattern": "[Cc]ricbuzz",
+  "pages": {
+    "home":                  { "path": "/",                                               "urlPattern": "cricbuzz\\.com/?$",                               "verified": true },
+    "liveScores":            { "path": "/cricket-match/live-scores",                      "urlPattern": "/cricket-match/live-scores/?$",                   "verified": true },
+    "recentMatches":         { "path": "/cricket-match/live-scores/recent-matches",       "urlPattern": "/cricket-match/live-scores/recent-matches",       "verified": true },
+    "upcomingMatches":       { "path": "/cricket-match/live-scores/upcoming-matches",     "urlPattern": "/cricket-match/live-scores/upcoming-matches",     "verified": true },
+    "series":                { "path": "/cricket-schedule/series/all",                    "urlPattern": "/cricket-schedule/series/all",                    "verified": true },
+    "scheduleInternational": { "path": "/cricket-schedule/upcoming-series/international", "urlPattern": "/cricket-schedule/upcoming-series/international", "verified": true },
+    "scheduleLeague":        { "path": "/cricket-schedule/upcoming-series/league",        "urlPattern": "/cricket-schedule/upcoming-series/league",        "verified": true },
+    "scheduleDomestic":      { "path": "/cricket-schedule/upcoming-series/domestic",      "urlPattern": "/cricket-schedule/upcoming-series/domestic",      "verified": true },
+    "scheduleWomen":         { "path": "/cricket-schedule/upcoming-series/women",         "urlPattern": "/cricket-schedule/upcoming-series/women",         "verified": true },
+    "scheduleAll":           { "path": "/cricket-schedule/upcoming-series/all",           "urlPattern": "/cricket-schedule/upcoming-series/all",           "verified": true },
+    "archives":              { "path": "/cricket-scorecard-archives",                     "urlPattern": "/cricket-scorecard-archives",                     "verified": true },
+    "news":                  { "path": "/cricket-news",                                   "urlPattern": "/cricket-news/?$",                                "verified": true },
+    "teams":                 { "path": "/cricket-team",                                   "urlPattern": "/cricket-team/?$",                                "verified": true },
+    "videos":                { "path": "/cricket-videos",                                 "urlPattern": "/cricket-videos/?$",                              "verified": true },
+    "rankingsMen":           { "path": "/cricket-stats/icc-rankings/men/batting",         "urlPattern": "/cricket-stats/icc-rankings/men/",                "verified": true },
+    "rankingsWomen":         { "path": "/cricket-stats/icc-rankings/women/batting",       "urlPattern": "/cricket-stats/icc-rankings/women/",              "verified": true },
+    "matchDetail":           { "path": "/live-cricket-scores/{matchId}/{slug}",           "urlPattern": "/live-cricket-scores/\\d+/[a-z0-9-]+",            "verified": true },
+    "seriesDetail":          { "path": "/cricket-series/{seriesId}/{slug}",               "urlPattern": "/cricket-series/\\d+/[a-z0-9-]+",                 "verified": true },
+    "playerProfile":         { "path": "/profiles/{playerId}/{slug}",                     "urlPattern": "/profiles/\\d+/[a-z0-9-]+",                       "verified": true },
+    "teamProfile":           { "path": "/cricket-team/{slug}/{teamId}",                   "urlPattern": "/cricket-team/[a-z0-9-]+/\\d+",                   "verified": true },
+    "scorecard":             { "path": "/live-cricket-scorecard/{matchId}/{slug}",        "urlPattern": "/live-cricket-scorecard/\\d+/[a-z0-9-]+",         "verified": false },
+    "matchSquads":           { "path": "/cricket-match-squads/{matchId}/{slug}",          "urlPattern": "/cricket-match-squads/\\d+/[a-z0-9-]+",           "verified": false },
+    "matchInfo":             { "path": "/cricket-match-facts/{matchId}/{slug}",           "urlPattern": "/cricket-match-facts/\\d+/[a-z0-9-]+",            "verified": false }
+  }
+}

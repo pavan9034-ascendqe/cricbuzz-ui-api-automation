@@ -1,0 +1,10 @@
+{
+  "_note": "Live scores tabs (links inside main). Match cards link to matchDetail (/live-cricket-scores/{id}/{slug}): open them by position, never by ID. Scores, status and team names are live data - never assert them.",
+  "headingPattern": "live cricket score",
+  "matchLinkPrefix": "/live-cricket-scores/",
+  "tabs": [
+    { "label": "Live",     "page": "liveScores" },
+    { "label": "Recent",   "page": "recentMatches" },
+    { "label": "Upcoming", "page": "upcomingMatches" }
+  ]
+}

@@ -1,0 +1,17 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+# Local environment (never commit)
+.env
+.env.*
+!.env.example
+
+# Saved copies of Cricbuzz pages (site content, never commit)
+/test-cases/**/*.html
+/test-cases/**/*_files/
